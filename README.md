@@ -1,5 +1,3 @@
-# Carol Lopes
-
 Frontend Developer com foco em interfaces funcionais e experiências de usuário bem construídas.
 Trabalho com Vue.js no dia a dia e exploro React + TypeScript em projetos próprios.
 
