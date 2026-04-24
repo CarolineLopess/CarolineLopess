@@ -17,19 +17,6 @@ Trabalho com Vue.js no dia a dia e exploro React + TypeScript em projetos própr
 
 ---
 
-## :construction: Projeto em destaque
-
-### [Meu Bairro em Obras](https://github.com/CarolineLopess/meu-bairro-em-obras)
-
-PWA cívica para acompanhamento de obras de pavimentação em São Paulo.  
-Os moradores podem visualizar o progresso das obras no mapa, consultar dados públicos de contratos e reportar ocorrências no bairro.
-
-**Tech:** Next.js · TypeScript · Tailwind CSS · Firebase · Leaflet · Gemini API 
-
-**Dados:** Contrato 176/SIURB24 — obtido via solicitação e-SIC junto à Prefeitura de SP
-
----
-
 ## :mailbox: Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/caroline-lopes-3b45591a8/)
