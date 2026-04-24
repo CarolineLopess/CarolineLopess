@@ -12,6 +12,8 @@ Trabalho com Vue.js no dia a dia e exploro React + TypeScript em projetos própr
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Retool](https://img.shields.io/badge/Retool-3D3D3D?style=flat&logo=retool&logoColor=white)
 
 ---
 
